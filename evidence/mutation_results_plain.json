@@ -1,0 +1,222 @@
+{
+  "mode": "Independent plain Java checks (not JUnit)",
+  "java_version": "openjdk version \"25.0.3\" 2026-04-21 LTS\nOpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)",
+  "baseline": {
+    "T1": "PASS",
+    "T2": "PASS",
+    "T3": "PASS",
+    "T4": "PASS",
+    "T5": "PASS",
+    "T6": "PASS",
+    "T7": "PASS",
+    "T8": "PASS"
+  },
+  "mutants": [
+    {
+      "id": "M1",
+      "category": "Arithmetic",
+      "original": "total += 4000",
+      "mutant": "total -= 4000",
+      "killed_by": [
+        "T1"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.AssertionError: expected 4130.0 but was -3870.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M2",
+      "category": "Arithmetic",
+      "original": "total += f.price",
+      "mutant": "total -= f.price",
+      "killed_by": [
+        "T1",
+        "T3",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.AssertionError: expected 4130.0 but was 3870.0",
+        "T3": "FAIL java.lang.AssertionError: expected 3080.0 but was 2920.0",
+        "T7": "FAIL java.lang.AssertionError: expected 2230.0 but was 2170.0",
+        "T8": "FAIL java.lang.AssertionError: expected 3190.0 but was 2810.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M3",
+      "category": "Arithmetic",
+      "original": "total += 2200",
+      "mutant": "total *= 2200",
+      "killed_by": [
+        "T7"
+      ],
+      "failures": {
+        "T7": "FAIL java.lang.AssertionError: expected 2230.0 but was 30.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M4",
+      "category": "Constant",
+      "original": "total += 2200",
+      "mutant": "total += 2000",
+      "killed_by": [
+        "T7"
+      ],
+      "failures": {
+        "T7": "FAIL java.lang.AssertionError: expected 2230.0 but was 2030.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M5",
+      "category": "Constant",
+      "original": "total += 1200",
+      "mutant": "total += 1300",
+      "killed_by": [
+        "T2"
+      ],
+      "failures": {
+        "T2": "FAIL java.lang.AssertionError: expected 1200.0 but was 1300.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M6",
+      "category": "Logical",
+      "original": "answer == 'y' || answer == 'Y'",
+      "mutant": "answer == 'y' && answer == 'Y'",
+      "killed_by": [
+        "T1",
+        "T3",
+        "T6"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.AssertionError: expected true",
+        "T3": "FAIL java.lang.AssertionError: expected true",
+        "T6": "FAIL java.lang.AssertionError: expected true"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M7",
+      "category": "Equivalent operand swap",
+      "original": "answer == 'y' || answer == 'Y'",
+      "mutant": "answer == 'Y' || answer == 'y'",
+      "killed_by": [],
+      "failures": {},
+      "status": "Equivalent"
+    },
+    {
+      "id": "M8",
+      "category": "Loop boundary",
+      "original": "k < food.size()",
+      "mutant": "k <= food.size()",
+      "killed_by": [
+        "T1",
+        "T2",
+        "T3",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.IndexOutOfBoundsException: Index 2 out of bounds for length 2",
+        "T2": "FAIL java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0",
+        "T3": "FAIL java.lang.IndexOutOfBoundsException: Index 2 out of bounds for length 2",
+        "T6": "FAIL java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0",
+        "T7": "FAIL java.lang.IndexOutOfBoundsException: Index 1 out of bounds for length 1",
+        "T8": "FAIL java.lang.IndexOutOfBoundsException: Index 2 out of bounds for length 2"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M9",
+      "category": "Loop boundary",
+      "original": "k < food.size()",
+      "mutant": "k < food.size() - 1",
+      "killed_by": [
+        "T1",
+        "T3",
+        "T5",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.AssertionError: expected 4130.0 but was 4100.0",
+        "T3": "FAIL java.lang.AssertionError: expected 3080.0 but was 3050.0",
+        "T5": "FAIL java.lang.AssertionError: missing exception ArrayIndexOutOfBoundsException",
+        "T7": "FAIL java.lang.AssertionError: expected 2230.0 but was 2200.0",
+        "T8": "FAIL java.lang.AssertionError: expected 3190.0 but was 3120.0"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M10",
+      "category": "Off-by-one",
+      "original": "MENU[f.itemno - 1]",
+      "mutant": "MENU[f.itemno]",
+      "killed_by": [
+        "T1",
+        "T3",
+        "T5",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.ArrayIndexOutOfBoundsException: Index 4 out of bounds for length 4",
+        "T3": "FAIL java.lang.ArrayIndexOutOfBoundsException: Index 4 out of bounds for length 4",
+        "T5": "FAIL java.lang.AssertionError: missing exception ArrayIndexOutOfBoundsException",
+        "T7": "FAIL java.lang.ArrayIndexOutOfBoundsException: Index 4 out of bounds for length 4",
+        "T8": "FAIL java.lang.AssertionError: expected [Pasta, Noodles] but was [Noodles, Coke]"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M11",
+      "category": "Off-by-one",
+      "original": "MENU[f.itemno - 1]",
+      "mutant": "MENU[f.itemno - 2]",
+      "killed_by": [
+        "T1",
+        "T3",
+        "T5",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 4",
+        "T3": "FAIL java.lang.ArrayIndexOutOfBoundsException: Index -1 out of bounds for length 4",
+        "T5": "FAIL java.lang.AssertionError: missing exception ArrayIndexOutOfBoundsException",
+        "T7": "FAIL java.lang.AssertionError: expected [Coke] but was [Noodles]",
+        "T8": "FAIL java.lang.AssertionError: expected [Pasta, Noodles] but was [Sandwich, Pasta]"
+      },
+      "status": "Killed"
+    },
+    {
+      "id": "M12",
+      "category": "Relational",
+      "original": "answer == 'y' || answer == 'Y'",
+      "mutant": "answer != 'y' || answer == 'Y'",
+      "killed_by": [
+        "T1",
+        "T2",
+        "T7",
+        "T8"
+      ],
+      "failures": {
+        "T1": "FAIL java.lang.AssertionError: expected true",
+        "T2": "FAIL java.lang.AssertionError: expected false",
+        "T7": "FAIL java.lang.AssertionError: expected false",
+        "T8": "FAIL java.lang.AssertionError: expected false"
+      },
+      "status": "Killed"
+    }
+  ],
+  "killed": 11,
+  "equivalent": 1,
+  "raw_rate": 91.66666666666667,
+  "adjusted_score": 100.0
+}

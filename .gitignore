@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+*.class
+__pycache__/
+evidence/mutation_results_junit.json

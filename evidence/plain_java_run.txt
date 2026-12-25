@@ -1,0 +1,16 @@
+Independent plain Java checks (not JUnit)
+Baseline: {'T1': 'PASS', 'T2': 'PASS', 'T3': 'PASS', 'T4': 'PASS', 'T5': 'PASS', 'T6': 'PASS', 'T7': 'PASS', 'T8': 'PASS'}
+M1 Killed T1
+M2 Killed T1, T3, T7, T8
+M3 Killed T7
+M4 Killed T7
+M5 Killed T2
+M6 Killed T1, T3, T6
+M7 Equivalent -
+M8 Killed T1, T2, T3, T6, T7, T8
+M9 Killed T1, T3, T5, T7, T8
+M10 Killed T1, T3, T5, T7, T8
+M11 Killed T1, T3, T5, T7, T8
+M12 Killed T1, T2, T7, T8
+Killed 11/12; adjusted score 100.0%
+Saved mutation_results_plain.json

@@ -1,0 +1,6 @@
+capabilities:
+  browserName: chrome
+  goog:chromeOptions:
+    args:
+      - --headless=new
+      - --window-size=1280,1000

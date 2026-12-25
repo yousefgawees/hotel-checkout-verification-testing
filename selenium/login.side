@@ -1,0 +1,668 @@
+{
+  "id": "616fc025-e6bb-4600-bc90-9922355f5720",
+  "version": "3.0",
+  "name": "BlueScape staff login automation",
+  "url": "https://practicetestautomation.com",
+  "tests": [
+    {
+      "id": "1b2d2802-727c-4c32-861b-a5dc684f586b",
+      "name": "Task 1 - Basic login tests with assertions",
+      "commands": [
+        {
+          "id": "bc337201-4c7c-4111-b371-8a8219b113f1",
+          "comment": "",
+          "command": "open",
+          "target": "/practice-test-login/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "03fbc42d-0d01-423d-81b6-e45e3d425c36",
+          "comment": "",
+          "command": "type",
+          "target": "id=username",
+          "targets": [],
+          "value": "student"
+        },
+        {
+          "id": "9dbef2e8-0cac-4634-8ea0-b8b8e9ffb66a",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [],
+          "value": "Password123"
+        },
+        {
+          "id": "e4055014-f51b-4147-93c9-c8ee924b04ef",
+          "comment": "",
+          "command": "click",
+          "target": "id=submit",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7a6bf246-682b-4e6b-9615-7b6fd9c5b35d",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "xpath=//*[normalize-space()='Log out']",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "896ed678-46c1-4d77-965d-dd561e32b01b",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Logged In Successfully"
+        },
+        {
+          "id": "f2dbac04-7a19-4963-88c6-2ed7dda08835",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "xpath=//*[normalize-space()='Log out']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "054eac64-090b-4429-b894-6c354c8b01a1",
+          "comment": "",
+          "command": "click",
+          "target": "xpath=//*[normalize-space()='Log out']",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c4797c77-8dc1-4a0b-a3b1-bed1a3bc23e1",
+          "comment": "",
+          "command": "open",
+          "target": "/practice-test-login/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "98e0f3c4-d7c9-4b99-9807-48df4166980d",
+          "comment": "",
+          "command": "type",
+          "target": "id=username",
+          "targets": [],
+          "value": "incorrectUser"
+        },
+        {
+          "id": "6200a227-6e6f-47c9-926f-942a15df5f3e",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [],
+          "value": "Password123"
+        },
+        {
+          "id": "14addc08-7787-48c1-b734-99f2e7a93dc1",
+          "comment": "",
+          "command": "click",
+          "target": "id=submit",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a833e77e-fbc5-4b65-a89e-591b3fc77da1",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "id=error",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "8a0c45cb-a66d-4af1-af12-9489cc76520c",
+          "comment": "",
+          "command": "waitForText",
+          "target": "id=error",
+          "targets": [],
+          "value": "Your username is invalid!"
+        },
+        {
+          "id": "83980a41-c3c4-401d-9704-07f0fa056416",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=error",
+          "targets": [],
+          "value": "Your username is invalid!"
+        },
+        {
+          "id": "18f0144a-3967-4b2b-a463-919d75a674dd",
+          "comment": "",
+          "command": "open",
+          "target": "/practice-test-login/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "00c4efdd-94a0-4559-8a9c-fea654d1b519",
+          "comment": "",
+          "command": "type",
+          "target": "id=username",
+          "targets": [],
+          "value": "student"
+        },
+        {
+          "id": "b0c9e9e7-38db-43fa-9114-f4080e23e80d",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [],
+          "value": "incorrectPassword"
+        },
+        {
+          "id": "ca976475-f203-44d8-b13a-2d3191c912f5",
+          "comment": "",
+          "command": "click",
+          "target": "id=submit",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7881377b-535e-446a-bb86-d7554010b4d6",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "id=error",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "dcfaa145-a7a5-4f6f-a1ff-35804054a46a",
+          "comment": "",
+          "command": "waitForText",
+          "target": "id=error",
+          "targets": [],
+          "value": "Your password is invalid!"
+        },
+        {
+          "id": "1c53733d-bd84-4e58-92b3-a589da7aa510",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=error",
+          "targets": [],
+          "value": "Your password is invalid!"
+        }
+      ]
+    },
+    {
+      "id": "523577df-691b-40c1-b8fb-5938e4eaf4a8",
+      "name": "Task 2 - Conditional flow",
+      "commands": [
+        {
+          "id": "6d70434f-3f4f-4368-a1ef-e21a94f35d16",
+          "comment": "",
+          "command": "open",
+          "target": "/practice-test-login/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "03a4c0bb-f7e6-4f2e-9693-fee334ad8c4f",
+          "comment": "",
+          "command": "waitForElementPresent",
+          "target": "id=submit",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "3972be9f-a5fd-4fb6-86f1-0aff1c8fd41a",
+          "comment": "",
+          "command": "executeScript",
+          "target": "return !document.getElementById('submit').disabled;",
+          "targets": [],
+          "value": "btnEnabled"
+        },
+        {
+          "id": "9cf84d02-e641-497b-bade-b1f0069beb6e",
+          "comment": "",
+          "command": "echo",
+          "target": "login button enabled = ${btnEnabled}",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bbc0d07a-f34f-45a2-aaca-f523816d5776",
+          "comment": "",
+          "command": "if",
+          "target": "${btnEnabled} == true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "babc4aab-7d01-4dd2-85e6-094172f9322d",
+          "comment": "",
+          "command": "type",
+          "target": "id=username",
+          "targets": [],
+          "value": "student"
+        },
+        {
+          "id": "b3844980-0d13-41a4-8920-cf308b3c9dcb",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [],
+          "value": "Password123"
+        },
+        {
+          "id": "eddef3aa-d924-488e-ba77-7939e833275b",
+          "comment": "",
+          "command": "click",
+          "target": "id=submit",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8497fb3d-540c-498c-8bcc-ab615c9e8b48",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "link=Log out",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "44164c1c-8da2-4b31-a31a-84b305029538",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Logged In Successfully"
+        },
+        {
+          "id": "d74a8b3f-0743-4c3d-a596-6f66acf80c4a",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "link=Log out",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "fe8ce3f6-e28c-4730-ae6a-a782e77333ca",
+          "comment": "",
+          "command": "click",
+          "target": "link=Log out",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c6a038b5-fbcd-423c-a19d-799a70b52bfe",
+          "comment": "",
+          "command": "else",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7718c1bd-5f7a-4210-962f-e4f09df8c0a5",
+          "comment": "",
+          "command": "assert",
+          "target": "btnEnabled",
+          "targets": [],
+          "value": "false"
+        },
+        {
+          "id": "d4c51259-ac7f-454a-9f6a-ca9ef95c8a5a",
+          "comment": "",
+          "command": "echo",
+          "target": "Login button disabled; no login attempted.",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a8f20b9-6e62-44e1-a834-144601a28ce1",
+          "comment": "",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "06f80b46-c85b-43dd-8c6d-cf8cd82d986b",
+      "name": "Task 3 - Loop over three credential pairs",
+      "commands": [
+        {
+          "id": "60528e6c-87b5-4191-89e3-42279468b62f",
+          "comment": "",
+          "command": "store",
+          "target": "0",
+          "targets": [],
+          "value": "success"
+        },
+        {
+          "id": "4ab9d812-0b8d-4042-81f4-724eb57e6e6c",
+          "comment": "",
+          "command": "store",
+          "target": "0",
+          "targets": [],
+          "value": "failed"
+        },
+        {
+          "id": "b20913c4-efd8-4ca2-b4a6-f85689b584a4",
+          "comment": "",
+          "command": "store",
+          "target": "1",
+          "targets": [],
+          "value": "i"
+        },
+        {
+          "id": "d0c2a253-b9bb-497a-9c44-e1c14ef3c7ea",
+          "comment": "",
+          "command": "while",
+          "target": "${i} <= 3",
+          "targets": [],
+          "value": "10"
+        },
+        {
+          "id": "0e511417-ea64-4131-9dba-6a34bed88e5a",
+          "comment": "",
+          "command": "open",
+          "target": "/practice-test-login/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "278855a3-b2c5-40cc-a941-0e4f558a1d63",
+          "comment": "",
+          "command": "if",
+          "target": "${i} == 1",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e1e6fba1-36ff-47ca-b35c-aa84af13e7fb",
+          "comment": "",
+          "command": "store",
+          "target": "student",
+          "targets": [],
+          "value": "user"
+        },
+        {
+          "id": "22c82e0b-79c6-484a-8d29-cb09904b1f8e",
+          "comment": "",
+          "command": "store",
+          "target": "Password123",
+          "targets": [],
+          "value": "pass"
+        },
+        {
+          "id": "38ed14d0-74d2-4ba5-9f74-6dca85106881",
+          "comment": "",
+          "command": "store",
+          "target": "none",
+          "targets": [],
+          "value": "expectedError"
+        },
+        {
+          "id": "dc48b6a2-bdc5-486e-91c4-24afe6022e94",
+          "comment": "",
+          "command": "elseIf",
+          "target": "${i} == 2",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7c748976-383f-4138-a82d-7c6583147b26",
+          "comment": "",
+          "command": "store",
+          "target": "student",
+          "targets": [],
+          "value": "user"
+        },
+        {
+          "id": "86aa9299-304e-4bff-826c-792f3661d53d",
+          "comment": "",
+          "command": "store",
+          "target": "wrongpass",
+          "targets": [],
+          "value": "pass"
+        },
+        {
+          "id": "18f4c2e0-443c-4819-8b2f-01f3acfa99ac",
+          "comment": "",
+          "command": "store",
+          "target": "Your password is invalid!",
+          "targets": [],
+          "value": "expectedError"
+        },
+        {
+          "id": "e6d284b8-a044-4b03-b60a-b1bf0c1ea15a",
+          "comment": "",
+          "command": "else",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1f85430c-4934-4527-bada-ec3d1a5e20ec",
+          "comment": "",
+          "command": "store",
+          "target": "wronguser",
+          "targets": [],
+          "value": "user"
+        },
+        {
+          "id": "3470b327-bfe0-4aaa-94bf-515e35201c62",
+          "comment": "",
+          "command": "store",
+          "target": "Password123",
+          "targets": [],
+          "value": "pass"
+        },
+        {
+          "id": "b2ee5e74-39ee-4b93-8f26-0e162e93e14a",
+          "comment": "",
+          "command": "store",
+          "target": "Your username is invalid!",
+          "targets": [],
+          "value": "expectedError"
+        },
+        {
+          "id": "fa293416-a607-419a-8136-fb5392e61eaf",
+          "comment": "",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1064ffff-fccd-434d-916a-cec6d28e583f",
+          "comment": "",
+          "command": "type",
+          "target": "id=username",
+          "targets": [],
+          "value": "${user}"
+        },
+        {
+          "id": "d5ad073d-43c6-4ab6-b45e-b5a563ad77d0",
+          "comment": "",
+          "command": "type",
+          "target": "id=password",
+          "targets": [],
+          "value": "${pass}"
+        },
+        {
+          "id": "b4cd908f-bfb0-4922-9ba0-11f3d0dd2ac3",
+          "comment": "",
+          "command": "click",
+          "target": "id=submit",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8085d4f4-7496-496d-b77a-14455aabcecb",
+          "comment": "",
+          "command": "if",
+          "target": "${i} == 1",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8e1fa3d7-139e-461c-b90d-78039b385167",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "link=Log out",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "6af848b2-2e1e-4f61-ba98-54a8b4f9cc47",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "Logged In Successfully"
+        },
+        {
+          "id": "6a22cbee-a032-4bef-8c32-906f7e7eeb0f",
+          "comment": "",
+          "command": "assertElementPresent",
+          "target": "link=Log out",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "29874507-1712-41f4-a228-a95852a1afb4",
+          "comment": "",
+          "command": "executeScript",
+          "target": "return Number(${success}) + 1;",
+          "targets": [],
+          "value": "success"
+        },
+        {
+          "id": "a364179b-369f-42f8-b927-b1fbd2d22f8f",
+          "comment": "",
+          "command": "echo",
+          "target": "Attempt ${i}: login SUCCEEDED",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b73d1c50-0a93-4fd5-96ce-0c0662045f6c",
+          "comment": "",
+          "command": "click",
+          "target": "link=Log out",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "90630afd-560d-406d-98c3-36d6be814ba7",
+          "comment": "",
+          "command": "else",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3056a534-40fe-4389-ab7f-492ae9dbc08d",
+          "comment": "",
+          "command": "waitForElementVisible",
+          "target": "id=error",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "8d1179a4-652a-428c-93d2-c387b7810bb2",
+          "comment": "",
+          "command": "waitForText",
+          "target": "id=error",
+          "targets": [],
+          "value": "${expectedError}"
+        },
+        {
+          "id": "cddf8267-0454-4d61-a71b-62cc5207ddcc",
+          "comment": "",
+          "command": "assertText",
+          "target": "id=error",
+          "targets": [],
+          "value": "${expectedError}"
+        },
+        {
+          "id": "cb63f620-ffbd-4b9f-ab67-3c67ccd04862",
+          "comment": "",
+          "command": "executeScript",
+          "target": "return Number(${failed}) + 1;",
+          "targets": [],
+          "value": "failed"
+        },
+        {
+          "id": "361ef3ee-8e56-4663-8306-1ff864174bbb",
+          "comment": "",
+          "command": "echo",
+          "target": "Attempt ${i}: login REJECTED as expected",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2558527a-0bae-484d-8259-51ebd67e15cc",
+          "comment": "",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cd6ec264-31fb-4f57-b4c3-c9f4e3952252",
+          "comment": "",
+          "command": "executeScript",
+          "target": "return Number(${i}) + 1;",
+          "targets": [],
+          "value": "i"
+        },
+        {
+          "id": "2e7a2fb1-19cf-4583-a314-8dc6cc1b5941",
+          "comment": "",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4b79bc5f-343c-40aa-8f66-0eb3f4b94bd2",
+          "comment": "",
+          "command": "echo",
+          "target": "SUMMARY: ${success} successful login(s), ${failed} failed login(s)",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6197ea5e-f1b5-49c6-a480-3c40e328f893",
+          "comment": "",
+          "command": "assert",
+          "target": "success",
+          "targets": [],
+          "value": "1"
+        },
+        {
+          "id": "a381d74c-6cdb-4454-89e5-8e0cbe19cb9e",
+          "comment": "",
+          "command": "assert",
+          "target": "failed",
+          "targets": [],
+          "value": "2"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "6e20e5be-7718-4205-86ae-1e141ee1049e",
+      "name": "Login suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "1b2d2802-727c-4c32-861b-a5dc684f586b",
+        "523577df-691b-40c1-b8fb-5938e4eaf4a8",
+        "06f80b46-c85b-43dd-8c6d-cf8cd82d986b"
+      ]
+    }
+  ],
+  "urls": [
+    "https://practicetestautomation.com/practice-test-login/"
+  ],
+  "plugins": []
+}
